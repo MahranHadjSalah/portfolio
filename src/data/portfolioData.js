@@ -74,6 +74,34 @@ export const experience = [
 
 export const featuredProjects = [
   {
+    id: 'rightsize',
+    title: 'RightSize',
+    kind: 'Hackathon · MindShift 3.0 — 3rd place',
+    period: 'Dec 2026',
+    status: 'award',
+    tagline: 'Right-size every AI request: the LLM with the smallest footprint that still meets your quality and speed needs.',
+    summary:
+      'Built at the MindShift 3.0 hackathon (5 December 2026), where it won 3rd place. RightSize recommends, for each task, the model and reasoning effort with the lowest carbon, energy or water footprint that still clears a quality floor and a latency cap. It works on daily snapshots of 82 commercial LLMs from 8 providers and keeps its recommendations up to date as footprints drift.',
+    role: 'Hackathon team build — data pipeline, decision engine, routing proxy and app. Awarded 3rd place.',
+    bullets: [
+      'Walk-forward backtest over 29 weeks and 8 tasks: 59% less CO₂ than always using the best model, at 95% of its quality, with zero decisions below the quality floor.',
+      'DriftGuard risk model: gradient-boosted quantile regression with conformal calibration predicts a P90 bound on each model’s footprint for the next week.',
+      'Decision engine picks the greenest model above the quality floor per task, and a linear programme (SciPy HiGHS) plans a team’s traffic under a footprint budget.',
+      'OpenAI- and Anthropic-compatible routing proxy with fallback, cost-aware objective and session affinity; works with coding agents such as Claude Code and OpenCode.',
+      'A to E eco-labels per task (DEA cross-efficiency), a Streamlit app, a CLI and a multi-team Console with downloadable footprint reports.',
+    ],
+    flow: [
+      { step: 'Clean', desc: '60,000 daily snapshots of 82 models: parse, de-duplicate, detect a frozen data period' },
+      { step: 'Score quality', desc: 'Map 8 tasks to their benchmarks; impute missing scores (58% lower error than a column average)' },
+      { step: 'Price the risk', desc: 'DriftGuard forecasts a calibrated P90 footprint bound for next week' },
+      { step: 'Decide and route', desc: 'Greenest model above the quality floor, served through a request router' },
+    ],
+    stack: ['Python', 'scikit-learn', 'SciPy', 'Streamlit', 'FastAPI', 'Vercel AI Gateway', 'React', 'Docker'],
+    links: { live: 'https://rightsize-eta.vercel.app', github: 'https://github.com/HosniBelfeki/rightsize' },
+    image: '/projects/rightsize/poster.jpg',
+    video: { src: '/projects/rightsize/demo.mp4', poster: '/projects/rightsize/poster.jpg' },
+  },
+  {
     id: 'supportai',
     title: 'SupportAi',
     kind: 'Internship · Your Best Solution',

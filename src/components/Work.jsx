@@ -12,7 +12,7 @@ export default function Work({ onOpenProject }) {
       id="work"
       eyebrow="Selected work"
       title="Products and systems I’ve built"
-      intro="Agentic AI and retrieval systems — an enterprise conversational AI platform from my internship and a LangGraph multi-agent platform."
+      intro="Agentic AI and LLM systems — an award-winning carbon-aware LLM router, an enterprise conversational AI platform from my internship, and a LangGraph multi-agent platform."
     >
       <div className="grid gap-4">
         {featuredProjects.map((p, i) => (

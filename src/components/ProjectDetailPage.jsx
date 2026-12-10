@@ -53,7 +53,23 @@ export default function ProjectDetailPage({ projectId, onBack, onNavigateProject
           </div>
         </Reveal>
 
-        {project.image && (
+        {project.video ? (
+          <Reveal className="mt-12">
+            <Card className="overflow-hidden bg-black">
+              <video
+                src={project.video.src}
+                poster={project.video.poster}
+                controls
+                playsInline
+                preload="metadata"
+                className="aspect-video w-full"
+              >
+                <a href={project.video.src}>Download the demo video</a>
+              </video>
+            </Card>
+            <p className="mt-2 text-sm text-subtle">Demo video</p>
+          </Reveal>
+        ) : project.image && (
           <Reveal className="mt-12">
             <Card className="overflow-hidden">
               <img src={project.image} alt={`${project.title} preview`} className="w-full" />

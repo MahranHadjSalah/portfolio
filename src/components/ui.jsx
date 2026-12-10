@@ -109,6 +109,7 @@ const statusStyles = {
   live: { label: 'Live', dot: 'bg-success', text: 'text-success', ring: 'border-success/30 bg-success/10' },
   'in-progress': { label: 'In progress', dot: 'bg-accent', text: 'text-accent', ring: 'border-accent/30 bg-accent/10' },
   personal: { label: 'Personal project', dot: 'bg-subtle', text: 'text-muted', ring: 'border-line bg-surface-2' },
+  award: { label: '3rd place · Hackathon', dot: 'bg-amber-500', text: 'text-amber-600 dark:text-amber-400', ring: 'border-amber-500/30 bg-amber-500/10' },
 };
 
 export function StatusBadge({ status }) {
