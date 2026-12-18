@@ -277,8 +277,16 @@ export const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
-// Synced from LinkedIn "Licenses & certifications" (most recent first).
+// Synced from LinkedIn "Licenses & certifications" (NVIDIA pinned first, then most recent).
 export const certifications = [
+  {
+    title: 'Building AI Agents with Multimodal Models',
+    issuer: 'NVIDIA',
+    date: 'Nov 2026',
+    credentialId: 'ZUyvGXGtTA-EeFnDz3HlNQ',
+    url: 'https://learn.nvidia.com/certificates?id=ZUyvGXGtTA-EeFnDz3HlNQ',
+    note: 'Deep Learning Institute',
+  },
   {
     title: 'Agentic AI Certified Foundations Associate',
     issuer: 'Oracle',
@@ -316,14 +324,6 @@ export const certifications = [
     credentialId: 'e941960d6c75493b1f1ea0b2a0605595',
     url: 'https://academy.claude.com/verify/e941960d6c75493b1f1ea0b2a0605595',
     note: 'Beta course',
-  },
-  {
-    title: 'Building AI Agents with Multimodal Models',
-    issuer: 'NVIDIA',
-    date: 'Nov 2026',
-    credentialId: 'ZUyvGXGtTA-EeFnDz3HlNQ',
-    url: 'https://learn.nvidia.com/certificates?id=ZUyvGXGtTA-EeFnDz3HlNQ',
-    note: 'Deep Learning Institute',
   },
   {
     title: 'Building AI Agents with CrewAI',
