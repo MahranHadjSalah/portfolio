@@ -272,6 +272,83 @@ export const navLinks = [
   { href: '#experience', label: 'Experience' },
   { href: '#work', label: 'Work' },
   { href: '#skills', label: 'Skills' },
+  { href: '#certificates', label: 'Certificates' },
   { href: '#about', label: 'About' },
   { href: '#contact', label: 'Contact' },
+];
+
+// Synced from LinkedIn "Licenses & certifications" (most recent first).
+export const certifications = [
+  {
+    title: 'Agentic AI Certified Foundations Associate',
+    issuer: 'Oracle',
+    date: 'Dec 2026',
+    credentialId: '5A1DA1F6C05F71E45AD8DFB6BBC69521504009628D0112220D0D13C037E88D6A',
+    url: 'https://catalog-education.oracle.com/pls/certview/sharebadge?id=5A1DA1F6C05F71E45AD8DFB6BBC69521504009628D0112220D0D13C037E88D6A',
+    note: 'Certification exam',
+  },
+  {
+    title: 'AI Agents Fundamentals',
+    issuer: 'Hugging Face',
+    date: 'Dec 2026',
+    credentialId: 'Mahran4vp',
+    url: 'https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/Mahran4vp/2026-12-18.png',
+    note: 'Hugging Face Agents Course',
+  },
+  {
+    title: 'Claude Academy: Claude Platform 101',
+    issuer: 'Anthropic',
+    date: 'Dec 2026',
+    credentialId: 'd42d1aee8b5774456e2d5c2b1cb7cf2d',
+    url: 'https://academy.claude.com/verify/d42d1aee8b5774456e2d5c2b1cb7cf2d',
+  },
+  {
+    title: 'Claude Academy: Claude Code 101',
+    issuer: 'Anthropic',
+    date: 'Dec 2026',
+    credentialId: '00a4a3694266dbbd8db68e9e639bfea0',
+    url: 'https://academy.claude.com/verify/00a4a3694266dbbd8db68e9e639bfea0',
+  },
+  {
+    title: 'Claude Academy: Building Effective Human-Agent Teams',
+    issuer: 'Anthropic',
+    date: 'Dec 2026',
+    credentialId: 'e941960d6c75493b1f1ea0b2a0605595',
+    url: 'https://academy.claude.com/verify/e941960d6c75493b1f1ea0b2a0605595',
+    note: 'Beta course',
+  },
+  {
+    title: 'Building AI Agents with Multimodal Models',
+    issuer: 'NVIDIA',
+    date: 'Nov 2026',
+    credentialId: 'ZUyvGXGtTA-EeFnDz3HlNQ',
+    url: 'https://learn.nvidia.com/certificates?id=ZUyvGXGtTA-EeFnDz3HlNQ',
+    note: 'Deep Learning Institute',
+  },
+  {
+    title: 'Building AI Agents with CrewAI',
+    issuer: 'DataCamp',
+    date: 'Nov 2026',
+    credentialId: 'fc62871f79f482fa3097d4614de9ffa037db05be',
+    url: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/fc62871f79f482fa3097d4614de9ffa037db05be',
+  },
+  {
+    title: 'Intro to AI Agents and Agentic AI',
+    issuer: '365 Data Science',
+    date: 'Nov 2026',
+    credentialId: 'CC-377DDABAFE',
+  },
+  {
+    title: 'Machine Learning with Python (V2)',
+    issuer: 'IBM',
+    date: 'Jun 2026',
+    credentialId: 'a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
+    url: 'https://www.credly.com/badges/a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
+    note: 'Credly badge',
+  },
+  {
+    title: 'AI Fluency: Framework & Foundations',
+    issuer: 'Anthropic',
+    date: 'Apr 2026',
+  },
 ];

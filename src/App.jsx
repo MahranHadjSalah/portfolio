@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Experience from './components/Experience';
 import Work from './components/Work';
 import Skills from './components/Skills';
+import Certifications from './components/Certifications';
 import EducationLeadership from './components/EducationLeadership';
 import About from './components/About';
 import Contact from './components/Contact';
@@ -96,6 +97,7 @@ export default function App() {
           <Experience onOpenProject={openProject} />
           <Work onOpenProject={openProject} />
           <Skills />
+          <Certifications />
           <EducationLeadership />
           <About />
           <Contact />
