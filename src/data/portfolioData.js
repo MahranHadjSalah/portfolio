@@ -277,7 +277,7 @@ export const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
-// Synced from LinkedIn "Licenses & certifications" (NVIDIA pinned first, then most recent).
+// Synced from LinkedIn "Licenses & certifications" (NVIDIA first, Anthropic last, otherwise most recent).
 export const certifications = [
   {
     title: 'Building AI Agents with Multimodal Models',
@@ -304,6 +304,27 @@ export const certifications = [
     note: 'Hugging Face Agents Course',
   },
   {
+    title: 'Building AI Agents with CrewAI',
+    issuer: 'DataCamp',
+    date: 'Nov 2026',
+    credentialId: 'fc62871f79f482fa3097d4614de9ffa037db05be',
+    url: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/fc62871f79f482fa3097d4614de9ffa037db05be',
+  },
+  {
+    title: 'Intro to AI Agents and Agentic AI',
+    issuer: '365 Data Science',
+    date: 'Nov 2026',
+    credentialId: 'CC-377DDABAFE',
+  },
+  {
+    title: 'Machine Learning with Python (V2)',
+    issuer: 'IBM',
+    date: 'Jun 2026',
+    credentialId: 'a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
+    url: 'https://www.credly.com/badges/a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
+    note: 'Credly badge',
+  },
+  {
     title: 'Claude Academy: Claude Platform 101',
     issuer: 'Anthropic',
     date: 'Dec 2026',
@@ -324,27 +345,6 @@ export const certifications = [
     credentialId: 'e941960d6c75493b1f1ea0b2a0605595',
     url: 'https://academy.claude.com/verify/e941960d6c75493b1f1ea0b2a0605595',
     note: 'Beta course',
-  },
-  {
-    title: 'Building AI Agents with CrewAI',
-    issuer: 'DataCamp',
-    date: 'Nov 2026',
-    credentialId: 'fc62871f79f482fa3097d4614de9ffa037db05be',
-    url: 'https://www.datacamp.com/completed/statement-of-accomplishment/course/fc62871f79f482fa3097d4614de9ffa037db05be',
-  },
-  {
-    title: 'Intro to AI Agents and Agentic AI',
-    issuer: '365 Data Science',
-    date: 'Nov 2026',
-    credentialId: 'CC-377DDABAFE',
-  },
-  {
-    title: 'Machine Learning with Python (V2)',
-    issuer: 'IBM',
-    date: 'Jun 2026',
-    credentialId: 'a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
-    url: 'https://www.credly.com/badges/a0db2f9f-f1cd-4de2-8076-8e38bb91e6c0',
-    note: 'Credly badge',
   },
   {
     title: 'AI Fluency: Framework & Foundations',
