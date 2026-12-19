@@ -36,15 +36,32 @@ export default function Work({ onOpenProject }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 interactive
-                className="group flex h-full flex-col p-5"
+                className="group flex h-full flex-col overflow-hidden"
+                aria-label={`${p.title} — view source code on GitHub`}
               >
-                <div className="flex items-center justify-between gap-3">
-                  <span className="font-mono text-[11px] uppercase tracking-wider text-subtle">{p.context}</span>
-                  <GithubIcon className="h-4 w-4 text-subtle transition-colors group-hover:text-fg" />
+                {p.image && (
+                  <div className="aspect-[16/9] overflow-hidden border-b border-line bg-surface-2">
+                    <img
+                      src={p.image}
+                      alt={`${p.title} preview`}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
+                  </div>
+                )}
+                <div className="flex flex-1 flex-col p-5">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-subtle">{p.context}</span>
+                    <GithubIcon className="h-4 w-4 text-subtle transition-colors group-hover:text-fg" />
+                  </div>
+                  <h4 className="mt-3 font-semibold text-fg">{p.title}</h4>
+                  <p className="mt-1.5 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
+                  <p className="mt-4 font-mono text-xs text-subtle">{p.stack.join(' · ')}</p>
+                  <span className="mt-5 inline-flex h-10 w-full items-center justify-center gap-2 rounded-full border border-line bg-surface text-sm font-medium text-fg transition-colors group-hover:border-fg group-hover:bg-fg group-hover:text-bg">
+                    <GithubIcon className="h-4 w-4" /> View on GitHub
+                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                  </span>
                 </div>
-                <h4 className="mt-3 font-semibold text-fg">{p.title}</h4>
-                <p className="mt-1.5 flex-1 text-sm leading-relaxed text-muted">{p.description}</p>
-                <p className="mt-4 font-mono text-xs text-subtle">{p.stack.join(' · ')}</p>
               </Card>
             </Reveal>
           ))}

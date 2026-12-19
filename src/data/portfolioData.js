@@ -165,6 +165,7 @@ export const otherProjects = [
     description: 'Voice assistant for elderly users in French and Tunisian Darija — Whisper STT, intent detection, SOS and medication reminders.',
     stack: ['Python', 'FastAPI', 'Whisper', 'React'],
     githubUrl: 'https://github.com/MahranHadjSalah/senior-voice',
+    image: '/projects/senior-voice/cover.jpg',
   },
   {
     title: 'SmartFinanceAnalyzer',
@@ -172,6 +173,7 @@ export const otherProjects = [
     description: 'Financial health diagnostics for SMEs: deterministic ratio engine plus LLM risk analysis, CSV import and PDF reports.',
     stack: ['React', 'Node.js', 'PostgreSQL', 'Gemini'],
     githubUrl: 'https://github.com/MahranHadjSalah/Smart-Finance-Analyzer',
+    image: '/projects/smart-finance/preview.jpg',
   },
   {
     title: 'Hand Vision & Gesture Studio',
@@ -179,6 +181,7 @@ export const otherProjects = [
     description: 'Real-time hand tracking with MediaPipe and OpenCV: air-drawing canvas, gesture controls and a gesture game.',
     stack: ['Python', 'OpenCV', 'MediaPipe'],
     githubUrl: 'https://github.com/MahranHadjSalah/Hand-detectors',
+    image: '/projects/hand-detectors/cover.jpg',
   },
   {
     title: 'University Absence Management',
@@ -186,6 +189,7 @@ export const otherProjects = [
     description: 'Role-based attendance platform with admin, professor and student dashboards, batch roll-calls and justifications.',
     stack: ['React', 'Express', 'SQLite', 'JWT'],
     githubUrl: 'https://github.com/MahranHadjSalah/University-Absence-Management',
+    image: '/projects/university-absence/cover.jpg',
   },
   {
     title: 'ATTT Inspection Booking',
@@ -193,6 +197,7 @@ export const otherProjects = [
     description: 'Mobile-first booking flow for vehicle technical inspections, implemented from a Figma design.',
     stack: ['React', 'CSS', 'Figma'],
     githubUrl: 'https://github.com/MahranHadjSalah/app_mobile',
+    image: '/projects/attt-mobile/cover.jpg',
   },
   {
     title: 'Flutter E-Commerce UI',
@@ -200,6 +205,7 @@ export const otherProjects = [
     description: 'Cross-platform shopping app UI: onboarding, catalog, checkout and wallet screens with skeleton loading.',
     stack: ['Flutter', 'Dart'],
     githubUrl: 'https://github.com/MahranHadjSalah/E-commerce-Complete-Flutter-UI-master',
+    image: '/projects/flutter-ecommerce/cover.jpg',
   },
 ];
 
