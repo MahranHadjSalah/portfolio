@@ -184,7 +184,7 @@ export const featuredProjects = [
     ],
     stack: ['Python', 'FastAPI', 'Whisper', 'librosa', 'OpenAI API', 'RAG', 'PostgreSQL', 'React', 'Tauri', 'Rust', 'Nginx'],
     links: { github: 'https://github.com/MahranHadjSalah/voice-score' },
-    image: '/projects/voice-score/poster.jpg',
+    image: '/projects/voice-score/preview.jpg',
     video: { src: '/projects/voice-score/demo.mp4', poster: '/projects/voice-score/poster.jpg' },
   },
 ];
