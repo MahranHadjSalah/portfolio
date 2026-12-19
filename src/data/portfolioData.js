@@ -126,6 +126,7 @@ export const featuredProjects = [
     stack: ['Python', 'FastAPI', 'LangGraph', 'LangChain', 'PostgreSQL', 'pgvector', 'Redis', 'RAG', 'GraphRAG'],
     links: { github: 'https://github.com/MahranHadjSalah/SupportAi' },
     image: '/projects/supportai/preview.jpg',
+    video: { src: '/projects/supportai/demo.mp4', poster: '/projects/supportai/poster.jpg' },
   },
   {
     id: 'enterprise-ai',
@@ -151,10 +152,40 @@ export const featuredProjects = [
     stack: ['LangGraph', 'LangChain', 'FastAPI', 'React', 'Vite'],
     links: { github: 'https://github.com/MahranHadjSalah/Entreprise-Ai' },
     image: '/projects/enterprise-ai/preview.jpg',
+    video: { src: '/projects/enterprise-ai/demo.mp4', poster: '/projects/enterprise-ai/poster.jpg' },
     gallery: [
       { src: '/projects/enterprise-ai/architecture_diagram.png', caption: 'Architecture diagram' },
       { src: '/projects/enterprise-ai/enterprise_ai_platform_blueprint.png', caption: 'Platform blueprint' },
     ],
+  },
+  {
+    id: 'voice-score',
+    title: 'VoiceScore',
+    kind: 'Voice intelligence platform · Whisper + RAG',
+    period: '2026',
+    status: 'team',
+    tagline: 'A voice-intelligence platform that scores support calls, coaches call-centre agents and connects them with clients.',
+    summary:
+      'VoiceScore measures and improves the quality of spoken customer support. Agents upload or record a call; Whisper transcribes it and an acoustic engine scores clarity, pace, pauses, filler words and tone, then recommends coaching exercises. Around it sit role-based portals for admins, managers, agents and clients, a RAG support agent grounded in the company knowledge base, a marketplace where clients find agents, tickets and messaging, plus a Tauri desktop app for live audio processing.',
+    role: 'Team project — full-stack platform, voice-analysis pipeline and production deployment.',
+    bullets: [
+      'Voice analysis pipeline: Whisper transcription with word-level timestamps plus librosa acoustic features (pitch with pYIN, energy, spectral centroid, MFCCs) to score clarity, pace, pauses, fillers and stability.',
+      'Coaching engine with guided exercises (breathing, pace, articulation), XP and progress tracking, and history that turns every recording into a trend line.',
+      'Four role-based portals (admin, manager, agent, client) with JWT auth, analytics dashboards, skill radar and score distribution.',
+      'AI support agent with retrieval-augmented generation over an uploaded knowledge base (PDF, DOCX, CSV), escalating to tickets and human agents.',
+      'Voice Mixer desktop app (Tauri + Rust): noise suppression, EQ, compressor, de-esser and background music with auto-ducking.',
+      'Deployed on an Ubuntu VM: FastAPI under systemd, React build behind an Nginx reverse proxy, PostgreSQL 16.',
+    ],
+    flow: [
+      { step: 'Capture', desc: 'Agent uploads a support call or records it in the browser' },
+      { step: 'Transcribe', desc: 'Whisper produces a word-timed transcript' },
+      { step: 'Score', desc: 'Acoustic features and pauses become clarity, pace and tone scores' },
+      { step: 'Coach', desc: 'Targeted exercises and dashboards track progress over time' },
+    ],
+    stack: ['Python', 'FastAPI', 'Whisper', 'librosa', 'OpenAI API', 'RAG', 'PostgreSQL', 'React', 'Tauri', 'Rust', 'Nginx'],
+    links: { github: 'https://github.com/MahranHadjSalah/voice-score' },
+    image: '/projects/voice-score/poster.jpg',
+    video: { src: '/projects/voice-score/demo.mp4', poster: '/projects/voice-score/poster.jpg' },
   },
 ];
 
