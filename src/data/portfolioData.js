@@ -264,12 +264,19 @@ export const education = [
   {
     degree: 'Computer Engineering Degree — Software Engineering',
     school: 'ISIMS Sfax',
+    schoolFull: 'Higher Institute of Computer Science and Multimedia of Sfax',
     period: '2025 – Present',
+    current: true,
+    start: '2025-09-15',
+    end: '2028-06-30',
+    expected: 'Expected 2028',
     courses: ['Software architecture & design patterns', 'Advanced databases', 'DevOps & collaborative platforms', 'Agile / Scrum', 'Machine learning & deep learning'],
   },
   {
     degree: 'Integrated Preparatory Cycle (MPI)',
     school: 'ISIMS Sfax',
+    schoolFull: 'Higher Institute of Computer Science and Multimedia of Sfax',
+    status: 'Completed',
     period: '2023 – 2025',
     courses: ['Algorithms & data structures', 'OOP (C, Python, Java)', 'Probability & statistics', 'Graph theory', 'Networks', 'Competitive programming'],
   },
@@ -278,16 +285,22 @@ export const education = [
 export const leadership = [
   {
     role: 'Vice President',
+    tag: 'Club leadership',
+    icon: 'crown',
     org: 'Intelligent Systems Club (ISC), ISIMS',
     description: 'Leadership, team coordination, and strategic development of club activities.',
   },
   {
     role: 'Head of Software & AI Department',
+    tag: 'Workshops & AI projects',
+    icon: 'cpu',
     org: 'Intelligent Systems Club (ISC), ISIMS',
     description: 'Leading technical initiatives, organizing workshops, and supervising software development and AI projects.',
   },
   {
     role: 'Student Entrepreneur',
+    tag: 'Startup',
+    icon: 'rocket',
     org: 'SNEE — National Student Entrepreneur Status, PEES Sfax',
     description: 'Recognized under Tunisia’s National Student Entrepreneur Program, supporting entrepreneurial initiatives and startup development.',
   },
